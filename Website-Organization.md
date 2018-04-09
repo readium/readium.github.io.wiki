@@ -36,7 +36,7 @@ The other section is a simple for-loop which fetches the four most recent news i
 
 The basic folder struture of the site is
 
-![site-folders](/assets/images/site-folders.jpg)
+[[https://github.com/readium/readium.github.io/blob/master/assets/images/site-folders.jpg]]
 
 The key elements are:
 
