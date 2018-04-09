@@ -6,7 +6,7 @@ In many Jekyll-driven websites, there is a single folder named _posts where a se
 
 The use of Jekyll in readium.org is a little different. Almost all the files have the form depicted in this diagram of the About/FAQ page:
 
-![home-page](/assets/images/Jekyll-Layout.jpg)
+[[https://github.com/readium/readium.github.io/blob/master/assets/images/Jekyll-Layout.jpg]]
 
 The content is in the file FAQ.md, written as markdown (actually Kramdown, dialect of markdown supported by Jekyll).  That file specifies in its "frontmatter" that is to be laid out in the layout-template named `page.html`.
 
@@ -26,7 +26,7 @@ In turn, `page.html` has two sections:
 
 The readium.org home page is a little different. It has the same head, header and footer as the other pages, but it also has two content sections. It looks like this:
 
-![home-page](/assets/images/Jekyll-Layout-Home.jpg)
+[[https://github.com/readium/readium.github.io/blob/master/assets/images/Jekyll-Layout-Home.jpg]]
 
 The first is a blob of straight HTML which displays the banner image overlaid with the "mission statement" of the Readium Foundation as well as two buttons, one of which takes users to the Chrome application download page and another which takes the user to the "Contributing" page on the website.
 
