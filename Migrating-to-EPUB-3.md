@@ -85,3 +85,159 @@ The following table provides a summary of the key features added in EPUB 3. For 
 
 ### Appendix B - EPUB 3 Basics
 
+This section provides some details about the actual structure and markup of EPUB 2 and 3 files by taking a brief view of the actual markup.  
+
+#### Structure and Naming
+The EPUB specs do not require particular folder structure or naming of files making up the EPUB, with the exception of the mimetype file and the contents of the META-INF folder. Although the specification has not changed significantly since EPUB 2, the recommended naming of files and folders is currently  
+
+Best practices would suggest the following structure,  
+
+```
+mimetype
+META-INF/container.xml
+META-INF/encyption.xml
+package.opf
+EPUB/html
+EPUB/css
+EPUB/fonts/
+EPUB/js
+EPUB/images
+EPUB/svg
+```
+
+But in practice this is largely up to the author. 
+
+#### The OPF Package File
+This example of EPUB 2 and 3 package files is based on two versions of Alice in Wonderland, one EPUB 2, the other EPUB3. As Alice is a very simple document, the changes are not radical but are critical.  Almost all the differences are in the package (OPF) document.
+
+Here is the EPUB 2 version.
+
+```
+<?xml version="1.0"?>
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0" unique-identifier="pubid">
+  <metadata>
+    <dc:title>Alice's Adventures in Wonderland</dc:title> 
+    <dc:creator>Lewis Carroll</dc:creator> 
+    <dc:date xmlns:opf="http://www.idpf.org/2007/opf" opf:event="creation">2013-08-29</dc:date>
+    <dc:subject>fiction</dc:subject> 
+    <dc:language>en-GB</dc:language> 
+    <dc:coverage>England - 19th Century</dc:coverage> 
+    <dc:rights>Public Domain</dc:rights> 
+    <dc:publisher>D. Appleton and Co</dc:publisher> 
+    <dc:identifier id="pubid">fab106a7-1f9f-4716-8c80-08932fe21b66</dc:identifier>
+  </metadata>
+  <manifest>
+  	 <!-- fonts -->
+    <item id="font0" href="fonts/MinionPro.otf" media-type="application/vnd.ms-opentype"/>
+    ...
+    <!-- navigation -->
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <!-- body content -->
+    <item id="titlepage" href="titlepage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter01" href="chapter01.xhtml" media-type="application/xhtml+xml"/>
+    ...
+  	 <!-- styling -->  
+    <item id="css" href="style.css" media-type="text/css"/>
+    <!-- images -->
+    <item id="img01a" href="images/alice01a.gif" media-type="image/gif"/>
+    ...
+  </manifest>
+ 
+  <spine toc="ncx">
+    <itemref idref="titlepage"/>
+    <itemref idref="chapter01"/>
+    ...
+  </spine>
+</package>
+```
+
+Alternatively, here is the EPUB 3 package:
+
+```
+<?xml version="1.0"?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="pub-id" version="3.0" >
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/"
+      xmlns:dcterms="http://purl.org/dc/terms/"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Alice's Adventures in Wonderland</dc:title> 
+    <dc:creator>Lewis Carroll</dc:creator> 
+    <dc:date>1865-07-04</dc:date>
+    <dc:subject>fiction</dc:subject>
+    <dc:language>en-GB</dc:language> 
+    <dc:coverage>England - 19th Century</dc:coverage> 
+    <dc:rights>Public Domain</dc:rights> 
+    <dc:publisher>D. Appleton and Co</dc:publisher> 
+    <dc:identifier id="pub-id">urn:uuid:7408D53A-5383-40AA-8078-5256C872AE41</dc:identifier>
+    <meta property="dcterms:modified">2016-03-14T11:23:26Z</meta>
+    <meta name="cover" content="coverpage" />
+  </metadata>
+  <manifest>
+  	 <!-- fonts -->
+    <item id="font0" href="fonts/MinionPro.otf" media-type="application/vnd.ms-opentype"/>
+    ...
+    <!-- navigation -->
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <!-- body content -->
+    <item id="titlepage" href="titlepage.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter01" href="chapter01.xhtml" media-type="application/xhtml+xml"/>
+    ...
+  	 <!-- styling -->  
+    <item id="css" href="style.css" media-type="text/css"/>
+    <!-- images -->
+    <item id="img01a" href="images/alice01a.gif" media-type="image/gif" properties="cover-image"/>
+    <item id="img02a" href="images/alice02a.gif" media-type="image/gif"/>
+    ...
+  </manifest>
+ 
+  <spine>
+    <itemref idref="titlepage"/>
+    <itemref idref="chapter01"/>
+    ...
+  </spine>
+</package>
+```
+
+As one can see, the changes are not large, but there are a few key changes that MUST be present for the document to be a valid EPUB 3.
+
+- The version attribute MUST be 3.0.
+- The meta element with the property dcterms:modified must be present and have a valid date.
+- If the document has a cover page, it must be declared in the meta element with the name of "cover".  There must be then a cover image in the manifest with the property "cover-image"
+- One of the content documents MUST be the EPUB 3 nav document, which declares the property "nav"
+
+Finally, the spine element in the package must NOT declare an ncx unless a NCX navigation file is present in ADDITION to the HTML nav file.
+
+#### Navigation
+The EPUB nav document is a very flexible entity.  It can be very simple such as in this EPUB 3 Alice file:
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">
+  <head>
+    <meta charset="utf-8" />
+      <link rel="stylesheet" type="text/css" href="style.css" />
+  </head>
+  <body class="reflow">
+    <nav xmlns:epub="http://www.idpf.org/2007/ops" epub:type="toc" id="toc">
+      <ol>
+        <li class="toc" id="chapter01">
+          <a href="chapter01.xhtml">I. Down the Rabbit-Hole</a>
+        </li>
+        <li class="toc" id="chapter02">
+          <a href="chapter02.xhtml">II. The Pool of Tears</a>
+        </li>
+      </ol>
+    </nav>
+  </body>
+</html>
+```
+
+Alternatively, the nav doc can leverage the new semantics introduced in EPUB 3 to produce rich, flexible navigation for the user.
+ 
+## Appendix C - Sample EPUB Files
+
+This appendix provides a guide to a series of example files of EPUB 3.  The file are intended to illustrate best-practices for a variety of common EPUB files. Each of the files listed below is available as both a fully built EPUB and as source code on github.  Naturally, given the complexity an breadth of the EPUB spec, the possibilities are nearly endless.  The intent of these examples is not to cover all possibilities but to provide guidance in best practices.
+
+### Simple EPUB 3
+
+
