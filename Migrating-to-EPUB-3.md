@@ -43,17 +43,44 @@ In EPUB 2, all content is laid out as reflowable content (just like a web page) 
 #### Richer Metadata
 In addition to EPUB 2's support for the Dublin Core metadata, EPUB 3 adds extensible support for metadata.  The <meta> and <link> elements have been added, which provides a declarative term vocabulary association mechanism, as well as the ability to describe not only the Publication as a whole, but also individual resources and/or fragments within it.
 
-### EPUB 2 vs. EPUB 3 Features
-The following table provides a summary of the key features supported by EPUB 2 and 3. For more detailed information, please see the official IDPF document here.
-
-|  EPUB 2  | EPUB 3 | Comment |
-|:-------------:|:-------------:|:------------:|
-| epubsecrets  | [http://epubsecrets.com/](http://epubsecrets.com/) | English |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-|   |  |  |
-
 ## Appendicies
 
-### Appendix A - EPUB 3 Basics
+### Appendix A - EPUB 2 vs. EPUB 3 Features
+The following table provides a summary of the key features added in EPUB 3. For more detailed information, please see the official IDPF document here as well as the links below.
+
+|  Feature  | Comment |
+|-------------|------------|
+| HTML5 support | EPUB 3 still requires the XML serialization |
+| SVG documents in the spine | IN EPUB 2, SVG documents had to be embedded in an XHTML page. However, support for this feature is limited. |
+| Support for MathML | XHTML Content Documents support embedded [MATHML](http://www.idpf.org/epub/30/spec/epub30-contentdocs.html#refMathML) but limit its usage to a restricted subset of the full MathML markup language.|
+| Fixed Layout | |
+|Navigation | TOC is now required in HTML.  A NCX is still permitted but a TOC is a requirement |
+| Accessibility | Most notably the inclusion of ARIA attributes for making dynamic content accessible  |
+| Linking | The IDPF has established a registry of linking schemes. [EPUBCFI](http://www.idpf.org/epub/30/spec/epub30-changes.html#refEPUBCFI) is the first scheme added to the registry, and can be used for linking into, between and within Publications. Reading System support for this scheme is required.|
+| Scripting | EPUB 3 Reading Systems may optionally support scripting, which was explicitly discouraged in EPUB 2. Scripted content must be identified as such in the package manifest [Publications30] |
+| Audio and video | Support for  audio and video embedded via the HTML5 audio and video elements is strongly encouraged. Reading Systems should support at least one of the MP4/H.264 and WebM/VP8 video codecs. For audio,  MP3 support is required, MP4 support is recommended|
+| Media overlays | This specification, EPUB Media Overlays 3.0, defines a usage of [SMIL] (Synchronized Multimedia Integration Language), the Package Document, the EPUB® Style Sheet, and the EPUB Content Document for representation of audio synchronized with the EPUB Content Document.|
+| Added modules from CSS3 | EPUB 3 defines a profile of CSS based on CSS 2.1 with added modules from CSS3, whereas EPUB 2 was based on a specific subset of CSS 2. Refer to [EPUB Style Sheets](http://www.idpf.org/epub/30/spec/epub30-contentdocs.html#sec-css) for more information.|
+| WOFF | EPUB 3 now requires Reading Systems to support both the OpenType and WOFF font formats for embedded fonts in conjunction with the CSS @font-face rules.
+| Semantic Inflection | Addition of the epub:type attribute to semantic inflection|
+| Content switching | Support has been simplified by having its  processing model defined so that it does not require document preprocessingPublication Metadata and Identity
+| Resource Metadata | SSML, PLS pronunciation lexicons and CSS3 Speech for enhanced text-to-speech playback|
+| Text-to-speech | Multiple features to assist Text-to-Speech (TTS) engines have been added. These include Package-level Pronunciation Lexicons, SSML attributes in XHTML Content Documents, and support for the CSS3 Speech Module. [ContentDocs30] |
+
+
+#### Features that have been removed or deprecated:
+
+|  Feature  | Comment |
+|:-------------:|:------------:|
+| DTBook
+| Out-of-Line XML Islands
+| Triggers
+| Bindings
+| Tours
+| Filesystem Container
+| Guide
+| NCX
+| 2.0.1 meta element |  |
+
+### Appendix B - EPUB 3 Basics
+
