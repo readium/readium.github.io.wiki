@@ -66,21 +66,22 @@ The following table provides a summary of the key features added in EPUB 3. For 
 | Content switching | Support has been simplified by having its  processing model defined so that it does not require document preprocessingPublication Metadata and Identity
 | Resource Metadata | SSML, PLS pronunciation lexicons and CSS3 Speech for enhanced text-to-speech playback|
 | Text-to-speech | Multiple features to assist Text-to-Speech (TTS) engines have been added. These include Package-level Pronunciation Lexicons, SSML attributes in XHTML Content Documents, and support for the CSS3 Speech Module. [ContentDocs30] |
+| Reading System Object | The epubReadingSystem object provides an interface through which a Scripted Content Document can query information about a user's Reading System. The object exposes properties of the Reading System (its name and version), and provides the hasFeature method which can be invoked to determine which features it supports. |
 
 
 #### Features that have been removed or deprecated:
 
 |  Feature  | Comment |
-|:-------------:|:------------:|
-| DTBook
-| Out-of-Line XML Islands
-| Triggers
-| Bindings
-| Tours
-| Filesystem Container
-| Guide
-| NCX
-| 2.0.1 meta element |  |
+|-------------|------------|
+| DTBook | Now deprecated in favor of HTML and CSS markup for audio accessibility |
+| Out-of-Line XML Islands | A controversial and ultimately unused feature |
+| Triggers | The trigger element  provided declarative control of audio and video content (cf. EPUB 3.0.1 trigger element). Authors are advised to use the native controls provided by the [HTML] audio and video elements. |
+| Bindings | EPUB no longer supports the use of bindings in the Package Document to provide an alternative scripted fallback for foreign resources embedded in an object element. The [HTML] object element's intrinsic fallback mechanism (embedded content) can be used to provide a Core Media Type fallback.|
+| Tours | The Package Document schema no longer includes the tours element (which was deprecated in OPF 2.0.1) and dropped entirely in EPUB 3.|
+| Filesystem Container | OCF 3.0 [OCF3] only defines a single-file (ZIP-based) container, and no longer defines a "Filesystem Container" abstraction. This change, along with new restrictions in Publications 3.0 restricting references to remote resources means that the only instantiation of an EPUB Publication defined at this time is the EPUB ZIP Container, and that EPUB files must in general contain all constituent parts of the Publication, with certain well-defined exceptions. For more info, please see the discussion [here](http://www.idpf.org/epub/30/spec/epub30-changes.html#sec-removals-filesystem-container). |
+| Guide | Use of the optional guide element in the Package Document has been deprecated in favor of the EPUB Navigation Document landmarks feature. Refer to EPUB Navigation Documents [ContentDocs30] for more information.|
+| NCX | The NCX has been superseded in favor of HTML-based (TOC.html) EPUB Navigation Documents.|
+| 2.0.1 meta element | The meta element defined in [OPF2] has been obsoleted and replaced by the new meta element, but may be included as an optional repeatable child of the metadata element for forwards compatibility purposes.  |
 
 ### Appendix B - EPUB 3 Basics
 
