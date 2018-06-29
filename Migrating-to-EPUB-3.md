@@ -1,6 +1,7 @@
 # Migrating to EPUB 3
 
 ### Abstract
+Blah blah...
 
 ### Introduction
 EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an excellent specification and provides support for some publishing needs, it was felt that it did not address digital publishing needs in several areas, including:
@@ -236,8 +237,14 @@ Alternatively, the nav doc can leverage the new semantics introduced in EPUB 3 t
  
 ## Appendix C - Sample EPUB Files
 
-This appendix provides a guide to a series of example files of EPUB 3.  The file are intended to illustrate best-practices for a variety of common EPUB files. Each of the files listed below is available as both a fully built EPUB and as source code on github.  Naturally, given the complexity an breadth of the EPUB spec, the possibilities are nearly endless.  The intent of these examples is not to cover all possibilities but to provide guidance in best practices.
+This appendix provides a guide to a series of example files of EPUB 3.  The file are intended to illustrate best-practices for a variety of common EPUB files. Each of the files listed below is available as both a fully built EPUB and as source code on github.  Naturally, given the complexity and breadth of the EPUB spec, the possibilities are nearly endless.  The intent of these examples is not to cover all possibilities but to provide guidance in best practices.
 
-### Simple EPUB 3
+|  Name  | EPUB | Sources | Online Example | Comment |
+|-------------|------------|-------------|-------|---- |
+| Tiny-EPUB | tiny3.epub | tiny-epub3 | tiny3.epub | A minimalist EPUB 3 possible | 
+| Tiny-FXL | tiny3-FXL.epub | tiny-fxl-epub3 | tiny3-FXL.epub | A minimalist fixed-layout EPUB 3 |
+| Tiny-SVG | tiny3-SVG.epub | tiny-svg-epub3 | tiny3-SVG.epub | A minimalist EPUB 3 with SVG |
+| Tiny-RTL | tiny3-RTL.epub | tiny-rtl-epub3 | tiny3-RTL.epub | A minimalist EPUB 3 with RTL text |
+| Alice3 | alice3.epub | alice3-source | alice.epub | A simple, basic epub | 
 
 
