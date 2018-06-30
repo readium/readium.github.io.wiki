@@ -1,7 +1,13 @@
 # Migrating to EPUB 3
+*Latest Draft: 1 July 2018*
+
+### Editors
+Ric Wright <br/>
+Luc Audrain <br/>
+George Kerscher
 
 ### Abstract
-Blah blah...
+EPUB 3 became a recommendation in 2011, but even today (mid-2018) the large majority of EPUBs being produced are still EPUB 2 documents.  This white paper explores the causes of this slow adoption and why it is important for producers to move to EPUB 3.  The paper also explores the key differences between EPUB 2 and 3.  
 
 ### Introduction
 EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an excellent specification and provides support for some publishing needs, it was felt that it did not address digital publishing needs in several areas, including:
