@@ -26,14 +26,14 @@ So why do EPUB producers continue to use EPUB 3?  There are four primary reasons
 
 - Momentum in that producers have a tooling and workflow for producing EPUB documents and do not see a compelling reason to change. 
 - Sufficiency can be simply summarized by "if it ain't broke, why fix it"?  For many publishing workflows, EPUB 2 is sufficient - they don't **need** the additonal features and capabilities offered by EPUB 3. 
-- Compatibility because not all EPUB readers fully support EPUB 3 so creating EPUBs that use the new features of EPUB 3 amy not even render in all readers.
-- Tools that support creating EPUBs (e.g. InDesign, Sigil, BlueGriffon and others), but while most can export EPUB 3, it is not easy to create EPUBs that leverage the new features in EPUB 3. Further, EPUBCheck is used by essentially all publishers (as well as Amazon, Apple and B&N)to validate EPUBs.  But EPUBCheck is not yet compliant with the latest version of the EPUB specification.  However, the elements of the spec that are not yet being validated are relatively minor.
+- Compatibility because not all EPUB readers fully support EPUB 3 so creating EPUBs that use the new features of EPUB 3 may not even render in all readers.
+- Tools that support creating EPUBs (*e.g.* InDesign, Sigil, BlueGriffon and others) can export EPUB 3, it is not easy to create EPUBs that leverage the new features in EPUB 3. Further, EPUBCheck is used by essentially all publishers (as well as Amazon, Apple and B&N)to validate EPUBs.  But EPUBCheck is not yet compliant with the latest version of the EPUB specification.  However, the elements of the spec that are not yet being validated are relatively minor.
 
 ### Why Switch to EPUB 3?
-So why should EPUB producers undertake the disruptive move to EPUB 3?  The short answer is to potentially offer a richer, more accessible book and to move beyond traditional long-format books and take advantage of the raft of features that were added to EPUB 3.x.  So what are those features that EPUB 3 enables?
+So why should EPUB producers undertake the disruptive move to EPUB 3?  The short answer is to potentially offer a richer, more accessible content and to move beyond traditional long-format books and take advantage of the raft of features that were added to EPUB 3.x.  So what are those features that EPUB 3 enables?
 
 #### Video and Audio Support
-EPUB 3 is based on (X)HTML5 which has built-in support for audio and video via the <audio> and <video> elements. Most of the EPUB readers on the market support embedded audio and video.
+EPUB 3 is based on (X)HTML5 which has built-in support for audio and video via the \<audio\> and \<video\> elements. Most of the EPUB readers on the market support embedded audio and video.
 
 #### JavaScript interactivity
 EPUB 3 allows authors to embed JavaScript within an EPU which enables and almost endless variety of user interaction, graphics and other possibilities. 
@@ -243,11 +243,11 @@ Alternatively, the nav doc can leverage the new semantics introduced in EPUB 3 t
  
 ## Appendix C - Sample EPUB Files
 
-This appendix provides a guide to a series of example files of EPUB 3.  The file are intended to illustrate best-practices for a variety of common EPUB files. Each of the files listed below is available as both a fully built EPUB and as source code on github.  Naturally, given the complexity and breadth of the EPUB spec, the possibilities are nearly endless.  The intent of these examples is not to cover all possibilities but to provide guidance in best practices.
+This appendix provides a guide to a series of example files of EPUB 3.  The files are intended to illustrate best-practices for a variety of common EPUB files. Each of the files listed below is available as both a fully built EPUB and as source code on github.  Naturally, given the complexity and breadth of the EPUB spec, the possibilities are nearly endless.  The intent of these examples is not to cover all possibilities but to provide guidance in best practices.
 
 |  Name  | EPUB | Sources | Online Example | Comment |
 |-------------|------------|-------------|-------|---- |
-| Tiny-EPUB | tiny3.epub | tiny-epub3 | tiny3.epub | A minimalist EPUB 3 possible | 
+| Tiny-EPUB | tiny3.epub | tiny-epub3 | tiny3.epub | The simplest EPUB 3 possible | 
 | Tiny-FXL | tiny3-FXL.epub | tiny-fxl-epub3 | tiny3-FXL.epub | A minimalist fixed-layout EPUB 3 |
 | Tiny-SVG | tiny3-SVG.epub | tiny-svg-epub3 | tiny3-SVG.epub | A minimalist EPUB 3 with SVG |
 | Tiny-RTL | tiny3-RTL.epub | tiny-rtl-epub3 | tiny3-RTL.epub | A minimalist EPUB 3 with RTL text |
