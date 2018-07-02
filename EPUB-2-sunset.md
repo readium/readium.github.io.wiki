@@ -4,10 +4,11 @@
 ### Editors
 Ric Wright <br/>
 Luc Audrain <br/>
+Tzviya Siegman<br/>
 George Kerscher
 
 ### Abstract
-EPUB 3 became a recommendation in 2011, but even today (mid-2018) the large majority of EPUBs being produced are still EPUB 2 documents.  This white paper explores the causes of this slow adoption and why it is important for producers to move to EPUB 3.  The paper also explores the key differences between EPUB 2 and 3.  
+EPUB 3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB 2 documents.  This white paper explores the causes of this slow adoption and why it is important for producers to move to EPUB 3.    
 
 ### Introduction
 EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an excellent specification and provides support for some publishing needs, it was felt that it did not address digital publishing needs in several areas, including:
@@ -19,36 +20,44 @@ EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.
 - Richer navigation
 - Fixed layout documents
 
-So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the spec becoming a recommendation 7 years ago, the vast majority of EPUB being produced these days (mid-2018) are still EPUB 2.  The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
-
-### Why Stay with EPUB 2?
-So why do EPUB producers continue to use EPUB 2?  There are four primary reasons: momentum, sufficiency, compatibility and tools.  
-
-- Momentum in that producers have a tooling and workflow for producing EPUB documents and do not see a compelling reason to change. 
-- Sufficiency can be simply summarized by "if it ain't broke, why fix it"?  For many publishing workflows, EPUB 2 is sufficient - they don't **need** the additional features and capabilities offered by EPUB 3. 
-- Compatibility because not all EPUB readers fully support EPUB 3 so creating EPUBs that use the new features of EPUB 3 may not even render in all readers.
-- Tools that support creating EPUBs (*e.g.* InDesign, Sigil, BlueGriffon and others) can export EPUB 3, it is not easy to create EPUBs that leverage the new features in EPUB 3. Further, EPUBCheck is used by essentially all publishers (as well as Amazon, Apple and B&N)to validate EPUBs.  But EPUBCheck is not yet compliant with the latest version of the EPUB specification.  However, the elements of the spec that are not yet being validated are relatively minor.
+So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days  are still EPUB 2.  The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
 
 ### Why Switch to EPUB 3?
-So why should EPUB producers undertake the disruptive move to EPUB 3?  The short answer is to potentially offer a richer, more accessible content and to move beyond traditional long-format books and take advantage of the raft of features that were added to EPUB 3.x.  So what are those features that EPUB 3 enables?
+So why should EPUB producers undertake the disruptive move to EPUB 3?  The short answer is to potentially offer richer, more accessible content and to move beyond traditional long-format books and leverage the capabilities offered by EPUB 3 that simply can't be achieved within the EPUB 2 specification. The next sections of this paper examine a number of use-cases which EPUB 2 cannot address but EPUB 3 can.
 
-#### Video and Audio Support
-EPUB 3 is based on (X)HTML5 which has built-in support for audio and video via the \<audio\> and \<video\> elements. Most of the EPUB readers on the market support embedded audio and video.
+#### 1. Structured Documents
+EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  While much can be done in HTML 4, HTML 5 introduced a number of important structural constructs (*e.g.* section, header, *etc.*).  This markup has two major advantanges:
 
-#### JavaScript interactivity
-EPUB 3 allows authors to embed JavaScript within an EPU which enables and almost endless variety of user interaction, graphics and other possibilities. 
+- The markup can be leveraged at authoring time to work with XML-aware production tools to both build the content as well as extracting useful information for curation, etc.
+- EPUB 3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB 2.
 
-#### Improved accessibility
-EPUB 3 (and its updated versions, 3.0.1, 3. and 3.2) has enabled a large number of enhancements (e.g. aria) to allow authors to produce far more accessible documents.  This allows access to many more potential consumers of an author's EPUB.
+#### 2. Certified Accessibility Requirements
+Thee are a number of common use cases where creating an accessible EPUB document is not only desirable but is actually an economic or legal requirement.  Examples of this include school textbooks, library materials, and some legal documents.
 
-#### Richer navigation
-EPUB 3 introduced an HTML-based table of contents (TOC).  This new TOC is required in EPUB 3 though an old-style NCX can also be included if desired (though discouraged).  Using HTML for the TOC allows authors to create beautiful, powerful TOCs.  This is not too critical in long-format novels, but is essential for any technical documents such text books.
+Although it has always been possible to create EPUB Publications with a high degree of accessibility, the EPUB 3 specification sets formal requirements that must be met to certify content as accessible. These requirements also provide Authors a clear set of guidelines to evaluate their content against, and allow certification of quality for consumers of that content.
 
-#### Fixed layout documents
-In EPUB 2, all content is laid out as reflowable content (just like a web page) which is then paginated (laid out on successive screens).  This is fine for long-format content, but there are many types of content that cannot be reflowed, such as children's picture books, cookbooks, forms, and other content where the position on the page is critical.
+The markup to provide this additional accessibility is NOT present in EPUB and the tools that have been developed (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.  While they will work with EPUB 2 to some extent, their full power to certify documents is dependent on EPUB 3 markup.
 
-#### Richer Metadata
-In addition to EPUB 2's support for the Dublin Core metadata, EPUB 3 adds extensible support for metadata.  The <meta> and <link> elements have been added, which provides a declarative term vocabulary association mechanism, as well as the ability to describe not only the Publication as a whole, but also individual resources and/or fragments within it.
+#### 3. Rich Navigation
+One of the criticisms of EPUB 2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB 2 the Author is dependent on the reading system's handling and presentation of the TOC.  
+
+Alternatively, in EPUB 3 Authors can create complex, beautiful TOCs that can be rendered by the reading system as HTML/CSS or read like an EPUB 2 NCX and displayed as the reading system wishes. 
+
+Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) \<guide> that was in EPUB 2, but much more complete.
+
+#### 4. STM Publishing
+In EPUB 2, all content is laid out as reflowable content (just like a web page) which is then paginated (laid out on successive screens).  This is fine for simple, long-format content, but there are many types of content that cannot be reflowed, such as children's picture books, cookbooks, forms, and technical papers where the position of the content on the page is critical.
+
+However, EPUB 3 added support for fixed layout documents, where every element on the page is laid out in absolute coordinates, as in a PDF.  This is not a requirement in simple long-format content, but it is an absolute requirement for amny types of content, as noted above.
+
+One area where several of these requirements come together is in the area of Scientific, Medical and Technical (STM) publishing.  Typically, such publishing requires fixed layout, highly-structured layout and rich navigation - all of which are difficult at best to author in EPUB 2.
+
+#### 5. Interactive Children's Books
+A very promising area of publishing digital books is interactive chidlren's books.  The rich presentation capabilites of EPUB is a good fit for interactive books.  Unfortunately, creating such interactive books almost always requires support for audio, video and user interactivity (e.g. via JavaScript) and EPUB 2 does not support any of this.
+
+Alternatively, EPUB 3 supports audio and video since it is HTML5.  Most EPUB 3 reading systems also support JavaScript interactivity (though JS support is a recommendation not a requirement). So Authors have all the tools they need to develop such rich, interactive content.
+
+Finally, EPUB 3 **also** supports media overlays, which provide synchronized audio narration for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
 ## Appendices
 
