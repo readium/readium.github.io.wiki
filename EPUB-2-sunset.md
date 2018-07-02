@@ -1,4 +1,4 @@
-# Migrating to EPUB 3
+# EPUB 2 sunset
 *Latest Draft: 1 July 2018*
 
 ### Editors
