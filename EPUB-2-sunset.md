@@ -38,29 +38,24 @@ EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML 
 
 #### 2. Enhanced typography
 
-As EPUB2 has limited support for high quality in text typography, ebooks composition even for simple text has been downgraded to a level not tolerated in the printing industry. 
-EPUB3 has brought back high quality with the continuous improvement of the CSS3 standard, including drop caps, image text wrapping.
+As EPUB2 has limited support for high quality in typography. eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
 
 #### 3. Better user experience
 
-Footnotes in EPUB2 brings the reader to loose context as she has to jump to the end of the chapter. 
-In EPUB3, footnotes pops up in front the underlying text and the reader doesn't loose the position of reading.
+Footnotes in EPUB2 can cause the reader to lose the of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
 Same with any accompanying document that the author wants to associate with the current content.
 
 #### 4. Support of any language
 
-EPUB2 is limited to left to right writings and lack of support for non-latin scripts. 
-EPUB3 runs any Unicode text, including rtl directionality and vertical writing. Arabic, Hebrew, Japanese, Chinese text can be published in EPUB3 files
+EPUB2 is limited to left to right (LTR) text and page-progression direction.  EPUB2 also doesn't support bidirectional (bidi) text. EPUB3, on the other hand, supports any Unicode text, including RTL directionality and vertical writing. Thus, virtually any language, including Arabic, Hebrew, Japanese, and Chinese, can now be published as EPUB3 files.
 
 #### 5. Accessibility Conformance Requirements
 
-With its embedded reading order, EPUB2 has already some basic accessibility features, but is not able to carry the full fledge of modern accessibility based on latest Web accessibility guidelines (WCAG).
-The markup to provide this additional accessibility is NOT present in EPUB 2.
+With its embedded reading order, EPUB2 already has some basic accessibility features, but is not capable of full modern accessibility based on latest Web accessibility guidelines (WCAG). The markup to provide this additional accessibility is NOT present in EPUB 2.
 
-EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content.
-The tools that have been developed (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
+EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibilty (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
 
-EPUB 3 **also** supports media overlays, which provide synchronized audio narration widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
+EPUB 3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
 #### 6. Richer Navigation
 
@@ -70,25 +65,25 @@ Alternatively, in EPUB 3 Authors can create complex, beautiful TOCs that can be 
 
 Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB 2, but is much more complete and thorough.
 
-#### 7. MathML support
+#### 7. MathML Support
 
 EPUB 3 also introduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
 
 ## Sunsetting EPUB2 production
 
-### Publishing industry EPUB2 use cases 
+### Publishing Industry EPUB2 Use Cases 
 
 #### 1. Novels and Essays
 
-Novels and essays are the perfect example of highly textual books where EPUB3 is a must. With high quality typography, readers are brought back to centennial text composition features that put the reading device far behind the pleasure of reading.
+Novels and essays are the perfect example of highly textual books where EPUB3 is a must. By enabling high quality typography and layout, readers are provided with first-class text composition that brings the pleasure of reading to the forefront - the way it should be!
 
 #### 2. STM Publishing
 
-With CSS3 layout techniques, text and graphics contents can be highly designed together still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPBU3.
+With CSS3 layout techniques, text and graphics contents can be highly designed while still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPUB3.
 
-## Official recommandations
+## Official Recommendations
 
-Several official bodies endorse even recommend EPUB3 for textual works in digital form:
+Several official bodies endorse or even recommend EPUB3 for textual works in digital form:
 
 * Library of Congress: "The Library of Congress Recommended Formats Statement (RFS) includes EPUB_3 as a preferred format for textual works in digital form. » in [LC preferences](https://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml)
 
@@ -253,6 +248,7 @@ As one can see, the changes are not large, but there are a few key changes that 
 - The meta element with the property dcterms:modified must be present and have a valid date.
 - If the document has a cover page, it must be declared in the meta element with the name of "cover".  There must be then a cover image in the manifest with the property "cover-image"
 - One of the content documents MUST be the EPUB 3 nav document, which declares the property "nav"
+- The metadata MUST include the `dcterms:modified` element which holds the date the last time the document was modified
 
 Finally, the spine element in the package must NOT declare an ncx unless a NCX navigation file is present in ADDITION to the HTML nav file.
 
