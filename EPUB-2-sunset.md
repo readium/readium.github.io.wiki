@@ -76,7 +76,7 @@ EPUB 3 also introduced support for a subset of MathML, which enables authors to 
 
 ## Sunsetting EPUB2 production
 
-###Publishing industry EPUB2 use cases 
+### Publishing industry EPUB2 use cases 
 
 #### 1. Novels and Essays
 
