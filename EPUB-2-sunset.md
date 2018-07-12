@@ -23,14 +23,15 @@ EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern an
 - Support of any language
 - Improved accessibility
 - Richer navigation
+- MathML support
 
-So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days  are still EPUB 2.  The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
+So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days are still EPUB 2. The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
 
 ### Why Switch to EPUB 3?
-So why should EPUB producers undertake the move to EPUB 3?  The short answer is to enable delivery of richer, more accessible content. To move beyond traditional long-format books and leverage the capabilities offered by EPUB 3 that simply can't be achieved within the EPUB 2 specification. The following sections examine a number of attractive use-cases which EPUB 2 cannot address but EPUB 3 can.
+So why should EPUB2 producers undertake the move to EPUB 3?  The short answer is to enable delivery of richer, more accessible content. To leverage the capabilities offered by EPUB 3 that simply can't be achieved properly within the EPUB 2 specification. The following sections examine a number of attractive use-cases where EPUB 2 shows more and more dramatically its obsolescence and where EPUB 3 benefits from continuous Web standards upgrades.
 
 #### 1. Structured Documents
-EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB 3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantanges:
+EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB 3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantages:
 
 - The markup can be leveraged at authoring time to work with XML-aware production tools to both build the content as well as extracting useful information for curation, etc.
 - EPUB 3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB 2.
@@ -61,7 +62,7 @@ The tools that have been developed (e.g. [ACE from DAISY](https://daisy.github.i
 
 EPUB 3 **also** supports media overlays, which provide synchronized audio narration widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
-#### 5. Richer Navigation
+#### 6. Richer Navigation
 
 One of the criticisms of EPUB 2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB 2 the Author is dependent on the reading system's handling and presentation of the TOC or they must add a second, redundant TOC.  
 
@@ -69,12 +70,13 @@ Alternatively, in EPUB 3 Authors can create complex, beautiful TOCs that can be 
 
 Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB 2, but is much more complete and thorough.
 
-#### 4. MathML support
+#### 7. MathML support
 
 EPUB 3 also introduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
 
-Sunsetting EPUB2 production
-Publishing industry EPUB2 use cases 
+## Sunsetting EPUB2 production
+
+###Publishing industry EPUB2 use cases 
 
 #### 1. Novels and Essays
 
