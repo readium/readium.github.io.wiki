@@ -88,7 +88,7 @@ With CSS3 layout techniques, text and graphics contents can be highly designed t
 
 ## Official recommandations
 
-Several official bodies endorse even recommend EPUB for textual works in digital form:
+Several official bodies endorse even recommend EPUB3 for textual works in digital form:
 
 * Library of Congress: "The Library of Congress Recommended Formats Statement (RFS) includes EPUB_3 as a preferred format for textual works in digital form. » in [LC preferences](https://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml)
 
