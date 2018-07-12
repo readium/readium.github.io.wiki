@@ -11,18 +11,18 @@ George Kerscher
 EPUB 3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB 2 documents.  This white paper explores EPUB 2 obsolescence in all its capabilities, even for simple books.   
 
 ### Introduction
-EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
+EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
 - HTML4
 - CSS2 with restrictions
 
-EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform to address digital publishing needs in several areas, including:
+EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform (HTML5/CSS3) to address digital publishing needs in several areas, including:
 
+- Structured documents
+- Enhanced typography
+- Better user experience 
+- Support of any language
 - Improved accessibility
 - Richer navigation
-- Fixed layout documents
-- Video and audio
-- MathML
-- JavaScript interactivity
 
 So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days  are still EPUB 2.  The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
 
@@ -35,35 +35,55 @@ EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML 
 - The markup can be leveraged at authoring time to work with XML-aware production tools to both build the content as well as extracting useful information for curation, etc.
 - EPUB 3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB 2.
 
-#### 2. Accessibility Conformance Requirements
-There are a number of common use cases where creating an accessible EPUB document is not only desirable but is actually an economic or legal requirement.  Examples of this include school textbooks, library materials, and some legal and public documents.
+#### 2. Enhanced typography
 
-Although it has always been possible to create EPUB publications with a high degree of accessibility, the EPUB 3 specification sets formal requirements that must be met to claim  content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content.
+As EPUB2 has limited support for high quality in text typography, ebooks composition even for simple text has been downgraded to a level not tolerated in the printing industry. 
+EPUB3 has brought back high quality with the continuous improvement of the CSS3 standard, including drop caps, image text wrapping.
 
-The markup to provide this additional accessibility is NOT present in EPUB 2 and the tools that have been developed (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.  While they will work with EPUB 2 to some extent, their full power to evaluate conformance is dependent on EPUB 3 markup.
+#### 3. Better user experience
 
-#### 3. Rich Navigation
+Footnotes in EPUB2 brings the reader to loose context as she has to jump to the end of the chapter. 
+In EPUB3, footnotes pops up in front the underlying text and the reader doesn't loose the position of reading.
+Same with any accompanying document that the author wants to associate with the current content.
+
+#### 4. Support of any language
+
+EPUB2 is limited to left to right writings and lack of support for non-latin scripts. 
+EPUB3 runs any Unicode text, including rtl directionality and vertical writing. Arabic, Hebrew, Japanese, Chinese text can be published in EPUB3 files
+
+#### 5. Accessibility Conformance Requirements
+
+With its embedded reading order, EPUB2 has already some basic accessibility features, but is not able to carry the full fledge of modern accessibility based on latest Web accessibility guidelines (WCAG).
+The markup to provide this additional accessibility is NOT present in EPUB 2.
+
+EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content.
+The tools that have been developed (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
+
+EPUB 3 **also** supports media overlays, which provide synchronized audio narration widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
+
+#### 5. Richer Navigation
+
 One of the criticisms of EPUB 2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB 2 the Author is dependent on the reading system's handling and presentation of the TOC or they must add a second, redundant TOC.  
 
 Alternatively, in EPUB 3 Authors can create complex, beautiful TOCs that can be rendered by the reading system as HTML/CSS or read like an EPUB 2 NCX and displayed as the reading system wishes. 
 
 Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB 2, but is much more complete and thorough.
 
-#### 4. STM Publishing
-In EPUB 2, all content is laid out as reflowable content (just like a web page) which is then paginated (*i.e.* laid out on successive screens).  This is fine for simple, long-format content, but there are many types of content that cannot be reflowed, such as children's picture books, cookbooks, forms, and technical papers where the position of the content on the page is critical.
+#### 4. MathML support
 
-However, EPUB 3 added support for fixed layout documents, where every element on the page is laid out in absolute coordinates.   
+EPUB 3 also introduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
 
-EPUB 3 also inroduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
+Sunsetting EPUB2 production
+Publishing industry EPUB2 use cases 
 
-One area where a number of these requirements come together is in the area of Scientific, Medical and Technical (STM) publishing.  Typically, such publishing requires fixed layout, mathematics support, highly-structured layout and rich navigation - all of which are difficult at best to author in EPUB 2.
+#### 1. Novels and Essays
 
-#### 5. Interactive Children's Books
-A very promising area of publishing digital books is interactive children's books.  The rich presentation capabilities of EPUB is a good fit for interactive books.  Unfortunately, creating such interactive books almost always requires support for audio, video and user interactivity (e.g. JavaScript) and EPUB 2 does not support any of this. ALso, most children's books are laid out as two-up, fixed-layout pages, which is not supported in EPUB 2.
+Novels and essays are the perfect example of highly textual books where EPUB3 is a must. With high quality typography, readers are brought back to centennial text composition features that put the reading device far behind the pleasure of reading.
 
-However, EPUB 3 supports audio and video since it is HTML5.  Most EPUB 3 reading systems also support JavaScript interactivity (though JS support is a recommendation not a requirement). So Authors have all the tools they need to develop such rich, interactive content. And EPUB 3 supports a rich grammar of fixed-layout.
+#### 2. STM Publishing
 
-Finally, EPUB 3 **also** supports media overlays, which provide synchronized audio narration widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
+With CSS3 layout techniques, text and graphics contents can be highly designed together still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPBU3.
+
 
 ## Appendices
 
