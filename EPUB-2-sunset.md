@@ -15,7 +15,7 @@ EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.
 - HTML4
 - CSS2 with restrictions
 
-EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium to on modern and sustainable standards from the Open Web Platform to address digital publishing needs in several areas, including:
+EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform to address digital publishing needs in several areas, including:
 
 - Improved accessibility
 - Richer navigation
