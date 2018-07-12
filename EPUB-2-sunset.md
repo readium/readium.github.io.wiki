@@ -86,6 +86,13 @@ Novels and essays are the perfect example of highly textual books where EPUB3 is
 
 With CSS3 layout techniques, text and graphics contents can be highly designed together still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPBU3.
 
+## Official recommandations
+
+Several official bodies endorse even recommend EPUB for textual works in digital form:
+
+* Library of Congress: "The Library of Congress Recommended Formats Statement (RFS) includes EPUB_3 as a preferred format for textual works in digital form. » in [LC preferences](https://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml)
+
+* DAISY Consortium: in [Baseline for Accessible EPUB 3](http://www.daisy.org/baseline)
 
 ## Appendices
 
