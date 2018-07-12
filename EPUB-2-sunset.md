@@ -8,10 +8,14 @@ Tzviya Siegman<br/>
 George Kerscher
 
 ### Abstract
-EPUB 3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB 2 documents.  This white paper explores the causes of this slow adoption and why it is important for producers to move to EPUB 3.    
+EPUB 3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB 2 documents.  This white paper explores EPUB 2 obsolescence in all its capabilities, even for simple books.   
 
 ### Introduction
-EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an excellent specification and provides support for some publishing needs, it was felt that it did not address digital publishing needs in several areas, including:
+EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was an sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
+- HTML4
+- CSS2 with restrictions
+
+EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium to on modern and sustainable standards from the Open Web Platform to address digital publishing needs in several areas, including:
 
 - Improved accessibility
 - Richer navigation
