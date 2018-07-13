@@ -38,11 +38,11 @@ EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML 
 
 #### 2. Enhanced typography
 
-As EPUB2 has limited support for high quality in typography. eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
+As EPUB2 has limited support for high quality in typography, eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
 
 #### 3. Better user experience
 
-Footnotes in EPUB2 can cause the reader to lose the of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
+Footnotes in EPUB2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
 Same with any accompanying document that the author wants to associate with the current content.
 
 #### 4. Support of any language
@@ -53,7 +53,7 @@ EPUB2 is limited to left to right (LTR) text and page-progression direction.  EP
 
 With its embedded reading order, EPUB2 already has some basic accessibility features, but is not capable of full modern accessibility based on latest Web accessibility guidelines (WCAG). The markup to provide this additional accessibility is NOT present in EPUB 2.
 
-EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibilty (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
+EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibility (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
 
 EPUB 3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
