@@ -11,11 +11,11 @@ George Kerscher
 EPUB&nbsp;3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB&nbsp;2 documents.  This white paper explores EPUB&nbsp;2 obsolescence in all its capabilities, even for simple books.   
 
 ### Introduction
-EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
+EPUB has been around since 2007 when EPUB&nbsp;2 became a recommendation of the IDPF.  While EPUB&nbsp;2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
 - HTML4
 - CSS2 with restrictions
 
-EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform (HTML5/CSS3) to address digital publishing needs in several areas, including:
+EPUB&nbsp;3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform (HTML5/CSS3) to address digital publishing needs in several areas, including:
 
 - Structured documents
 - Enhanced typography
@@ -25,74 +25,74 @@ EPUB 3 was designed in 2010 by IDPF with help from DAISY Consortium on modern an
 - Richer navigation
 - MathML support
 
-So EPUB 3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days are still EPUB 2. The intent of this white paper is to explore why this might be and to show why a migration to EPUB 3 makes sense in so many ways.
+So EPUB&nbsp;3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days are still EPUB&nbsp;2. The intent of this white paper is to explore why this might be and to show why a migration to EPUB&nbsp;3 makes sense in so many ways.
 
-### Why Switch to EPUB 3?
-So why should EPUB 2 producers undertake the move to EPUB 3?  The short answer is to enable delivery of richer, more accessible content. To leverage the capabilities offered by EPUB 3 that simply can't be achieved properly within the EPUB 2 specification. The following sections examine a number of attractive use-cases where EPUB 2 shows more and more dramatically its obsolescence and where EPUB 3 benefits from continuous Web standards upgrades.
+### Why Switch to EPUB&nbsp;3?
+So why should EPUB&nbsp;2 producers undertake the move to EPUB&nbsp;3?  The short answer is to enable delivery of richer, more accessible content. To leverage the capabilities offered by EPUB&nbsp;3 that simply can't be achieved properly within the EPUB&nbsp;2 specification. The following sections examine a number of attractive use-cases where EPUB&nbsp;2 shows more and more dramatically its obsolescence and where EPUB&nbsp;3 benefits from continuous Web standards upgrades.
 
 #### 1. Structured Documents
-EPUB 2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB 3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantages:
+EPUB&nbsp;2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB&nbsp;3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantages:
 
 - The markup can be leveraged at authoring time to work with XML-aware production tools to both build the content as well as extracting useful information for curation, etc.
-- EPUB 3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB 2.
+- EPUB&nbsp;3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB&nbsp;2.
 
 #### 2. Enhanced typography
 
-As EPUB 2 has limited support for high quality in typography, eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB 3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
+As EPUB&nbsp;2 has limited support for high quality in typography, eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB&nbsp;3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
 
 #### 3. Better user experience
 
-Footnotes in EPUB 2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB 3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
+Footnotes in EPUB&nbsp;2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB&nbsp;3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
 Same with any accompanying document that the author wants to associate with the current content.
 
 #### 4. Support of any language
 
-EPUB 2 is limited to left to right (LTR) text and page-progression direction.  EPUB 2 also doesn't support bidirectional (bidi) text. EPUB 3, on the other hand, supports any Unicode text, including RTL directionality and vertical writing. Thus, virtually any language, including Arabic, Hebrew, Japanese, and Chinese, can now be published as EPUB 3 files.
+EPUB&nbsp;2 is limited to left to right (LTR) text and page-progression direction.  EPUB&nbsp;2 also doesn't support bidirectional (bidi) text. EPUB&nbsp;3, on the other hand, supports any Unicode text, including RTL directionality and vertical writing. Thus, virtually any language, including Arabic, Hebrew, Japanese, and Chinese, can now be published as EPUB&nbsp;3 files.
 
 #### 5. Accessibility Conformance Requirements
 
-With its embedded reading order, EPUB 2 already has some basic accessibility features, but is not capable of full modern accessibility based on latest Web accessibility guidelines (WCAG). The markup to provide this additional accessibility is NOT present in EPUB 2.
+With its embedded reading order, EPUB&nbsp;2 already has some basic accessibility features, but is not capable of full modern accessibility based on latest Web accessibility guidelines (WCAG). The markup to provide this additional accessibility is NOT present in EPUB&nbsp;2.
 
-EPUB 3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibility (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB 3 markup.
+EPUB&nbsp;3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibility (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB&nbsp;3 markup.
 
-EPUB 3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB 3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
+EPUB&nbsp;3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB&nbsp;3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
 #### 6. Richer Navigation
 
-One of the criticisms of EPUB 2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB 2 the Author is dependent on the reading system's handling and presentation of the TOC or they must add a second, redundant TOC.  
+One of the criticisms of EPUB&nbsp;2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB&nbsp;2 the Author is dependent on the reading system's handling and presentation of the TOC or they must add a second, redundant TOC.  
 
-Alternatively, in EPUB 3 Authors can create complex, beautiful TOCs that can be rendered by the reading system as HTML/CSS or read like an EPUB 2 NCX and displayed as the reading system wishes. 
+Alternatively, in EPUB&nbsp;3 Authors can create complex, beautiful TOCs that can be rendered by the reading system as HTML/CSS or read like an EPUB&nbsp;2 NCX and displayed as the reading system wishes. 
 
-Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB 2, but is much more complete and thorough.
+Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB&nbsp;2, but is much more complete and thorough.
 
 #### 7. MathML Support
 
-EPUB 3 also introduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
+EPUB&nbsp;3 also introduced support for a subset of MathML, which enables authors to create EPUB documents with markup that is rendered as mathematical equations.
 
-## Sunsetting EPUB 2 production
+## Sunsetting EPUB&nbsp;2 production
 
-### Publishing Industry EPUB 2 Use Cases 
+### Publishing Industry EPUB&nbsp;2 Use Cases 
 
 #### 1. Novels and Essays
 
-Novels and essays are the perfect example of highly textual books where EPUB 3 is a must. By enabling high quality typography and layout, readers are provided with first-class text composition that brings the pleasure of reading to the forefront - the way it should be!
+Novels and essays are the perfect example of highly textual books where EPUB&nbsp;3 is a must. By enabling high quality typography and layout, readers are provided with first-class text composition that brings the pleasure of reading to the forefront - the way it should be!
 
 #### 2. STM Publishing
 
-With CSS3 layout techniques, text and graphics contents can be highly designed while still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPUB 3.
+With CSS3 layout techniques, text and graphics contents can be highly designed while still keeping responsive capabilities to adapt different screen sizes. Specialized content like mathematical equations benefit from the MathML support of EPUB&nbsp;3.
 
 ## Official Recommendations
 
-Several official bodies endorse or even recommend EPUB 3 for textual works in digital form:
+Several official bodies endorse or even recommend EPUB&nbsp;3 for textual works in digital form:
 
-* Library of Congress: "The Library of Congress Recommended Formats Statement (RFS) includes EPUB_3 as a preferred format for textual works in digital form. » in [LC preferences](https://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml)
+* Library of Congress: "The Library of Congress Recommended Formats Statement (RFS) includes EPUB&nbsp;3 as a preferred format for textual works in digital form. » in [LC preferences](https://www.loc.gov/preservation/digital/formats/fdd/fdd000278.shtml)
 
 * DAISY Consortium: in [Baseline for Accessible EPUB 3](http://www.daisy.org/baseline)
 
 ## Appendices
 
 ### Appendix A - EPUB 2 vs. EPUB 3 Features
-The following table provides a summary of the key features added in EPUB 3. For more detailed information, please see the official IDPF document here as well as the links below.
+The following table provides a summary of the key features added in EPUB&nbsp;3. For more detailed information, please see the official IDPF document here as well as the links below.
 
 |  Feature  | Comment |
 |-------------|------------|
