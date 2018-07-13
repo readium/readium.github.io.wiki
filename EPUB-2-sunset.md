@@ -42,8 +42,8 @@ As EPUB&nbsp;2 has limited support for high quality in typography, eBook composi
 
 #### 3. Better user experience
 
-Footnotes in EPUB&nbsp;2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. Alternatively, EPUB&nbsp;3 footnotes pops up in front of the underlying text so the reader doesn't lose their reading position.
-Same with any accompanying document that the author wants to associate with the current content.
+Footnotes in EPUB&nbsp;2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. 
+HTML5 also introduced the <aside> element which reading systems (such as iBooks) can use to render popup footnotes. There is an excellent [article](http://www.pigsgourdsandwikis.com/2012/05/creating-pop-up-footnotes-in-epub-3-and.html) by Liz Castro on how this can be done. Leveraging such new features enabled by HTML5 allows authors to create a much more seamless, compelling experience. The reader doesn't lose their reading position.
 
 #### 4. Support of any language
 
