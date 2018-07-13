@@ -8,7 +8,7 @@ Tzviya Siegman<br/>
 George Kerscher
 
 ### Abstract
-EPUB 3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB 2 documents.  This white paper explores EPUB 2 obsolescence in all its capabilities, even for simple books.   
+EPUB&nbsp;3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB&nbsp;2 documents.  This white paper explores EPUB&nbsp;2 obsolescence in all its capabilities, even for simple books.   
 
 ### Introduction
 EPUB has been around since 2007 when EPUB 2 became a recommendation of the IDPF.  While EPUB 2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
