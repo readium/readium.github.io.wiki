@@ -55,13 +55,13 @@ EPUB&nbsp;3 now has a formal [accessibility standard](https://www.w3.org/Submiss
 
 EPUB&nbsp;3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB&nbsp;3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
-#### 6. Richer Navigation
+#### 6. Rich Navigation
 
-One of the criticisms of EPUB&nbsp;2 was that its support for navigation was fairly primitive, providing the machine-readable (XML) content of the NCX table of contents (TOC) and, optionally, a guide section with references to specific parts of the doc. But if the Author needs a well-formed and attractive TOC in EPUB&nbsp;2 the Author is dependent on the reading system's handling and presentation of the TOC or they must add a second, redundant TOC.  
+One of the criticisms of EPUB&nbsp;2 was that its support for navigation was fairly primitive. The NCX provided the machine-readable table of contents (TOC). The guide element provided optional links to specific sections of an ebook. But the NCX could not be formatted, not even to include an italic word. Authors had to live with the NCX’s limitations, or else provide a second, redundant TOC in HTML.
 
-Alternatively, in EPUB&nbsp;3 Authors can create complex, beautiful TOCs that can be rendered by the reading system as HTML/CSS or read like an EPUB&nbsp;2 NCX and displayed as the reading system wishes. 
+EPUB&nbsp;3 replaced the NCX with the HTML `nav` element, which can be displayed to the reader with the full power of HTML/CSS *and* processed by the reading system as the NCX was before. 
 
-Beyond this, Authors can also leverage the [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/) which provides a very rich, extensive set of terms analogous to the (now obsolete) `<guide>` that was in EPUB&nbsp;2, but is much more complete and thorough.
+EPUB 3 also supports more specialized `nav` elements. The page-list `nav` element maps print page numbers to locations in the EPUB, which is crucial for accessibility in contexts like classrooms. Landmarks `nav` elements can provide links to the fundamental structures of a publication. 
 
 #### 7. MathML Support
 
