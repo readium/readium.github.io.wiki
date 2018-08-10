@@ -26,7 +26,7 @@ EPUB&nbsp;3 was designed in 2010 by IDPF with help from DAISY Consortium on mode
 So EPUB&nbsp;3 was chartered in May of 2010 and became a recommendation in 2011.  However, despite the specification becoming a recommendation years ago, a significant proportion of EPUBs being produced these days are still EPUB&nbsp;2. The intent of this white paper is to explore why this might be and to show why a migration to EPUB&nbsp;3 makes sense in so many ways.
 
 ### Why Switch to EPUB&nbsp;3?
-So why should EPUB&nbsp;2 producers undertake the move to EPUB&nbsp;3?  The short answer is to enable delivery of richer, more accessible content. To leverage the capabilities offered by EPUB&nbsp;3 that simply can't be achieved properly within the EPUB&nbsp;2 specification. The following sections examine a number of attractive use-cases where EPUB&nbsp;2 shows more and more dramatically its obsolescence and where EPUB&nbsp;3 benefits from continuous Web standards upgrades.
+Why should EPUB&nbsp;2 producers switch to EPUB&nbsp;3?  The short answer is to enable delivery of richer, more accessible content. EPUB&nbsp;3 is simply more capable, more expressive, more powerful. The following sections examine various use-cases, which show how EPUB&nbsp;3, based on today's web technology, leaves EPUB 2 behind. 
 
 #### 1. Structured Documents
 EPUB&nbsp;2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB&nbsp;3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantages:
