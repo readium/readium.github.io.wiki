@@ -1,10 +1,10 @@
 # EPUB 2 sunset
-*Latest Draft: 3 July 2018*
+*Latest Draft: 10 August 2018*
 
 ### Editors
 Ric Wright <br/>
 Luc Audrain <br/>
-Tzviya Siegman<br/>
+Dave Cramer<br/>
 George Kerscher
 
 ### Abstract
@@ -290,5 +290,4 @@ This appendix provides a guide to a series of example files of EPUB 3.  The file
 | Tiny-SVG | tiny3-SVG.epub | tiny-svg-epub3 | tiny3-SVG.epub | A minimalist EPUB 3 with SVG |
 | Tiny-RTL | tiny3-RTL.epub | tiny-rtl-epub3 | tiny3-RTL.epub | A minimalist EPUB 3 with RTL text |
 | Alice3 | alice3.epub | alice3-source | alice.epub | A simple, basic epub | 
-
 
