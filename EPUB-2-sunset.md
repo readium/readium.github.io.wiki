@@ -11,9 +11,7 @@ George Kerscher
 Although EPUB&nbsp;3 has been a recommended specification since 2011, many publishers are still creating EPUB 2 files. This white paper describes the many advantages of moving to EPUB&nbsp;3, and recommends that all publishers stop creating EPUB 2.  
 
 ### Introduction
-EPUB has been around since 2007 when EPUB&nbsp;2 became a recommendation of the IDPF.  While EPUB&nbsp;2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
-- HTML4
-- CSS2 with restrictions
+EPUB has been around since 1999, although it was known as OEB back then. What we know as EPUB 2 was finalized in 2007. OEB and EPUB have always had the great strength of adapting the content to the reader, in marked contrast to PDF. And they were built on existing standards like XHTML 1.1 and CSS 2, although EPUB has always relied on "profiles" of these standards, often supporting only a subset. 
 
 EPUB&nbsp;3 was designed in 2010 by IDPF with help from DAISY Consortium on modern and sustainable standards from the Open Web Platform (HTML5/CSS3) to address digital publishing needs in several areas, including:
 
