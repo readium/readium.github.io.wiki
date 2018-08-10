@@ -49,9 +49,9 @@ EPUB 2 cannot support right-to-left text, bidirectional (bidi) text, or vertical
 
 #### 5. Accessibility Conformance Requirements
 
-With its embedded reading order, EPUB&nbsp;2 already has some basic accessibility features, but is not capable of full modern accessibility based on latest Web accessibility guidelines (WCAG). The markup to provide this additional accessibility is NOT present in EPUB&nbsp;2.
+EPUB&nbsp;2 has some basic accessibility features, but is not capable of full compliance with the latest Web accessibility guidelines (WCAG), which depend on the richer semantics offered by HTML5 and included in EPUB&nbsp;3. 
 
-EPUB&nbsp;3 specification sets formal requirements that must be met to claim content is conforming to the accessibility specification.  These requirements also provide authors a clear set of guidelines to evaluate their content against, and allow third party certification of quality for consumers of that content. The tools that have been developed to assess accessibility (e.g. [ACE from DAISY](https://daisy.github.io/ace/)) have been developed to work with EPUB&nbsp;3 markup.
+EPUB&nbsp;3 now has a formal [accessibility standard](https://www.w3.org/Submission/2017/SUBM-epub-a11y-20170125/), which provides guidance for authors, and enables certification of quality for readers. The DAISY Consortium has even created an [accessibility checker](https://daisy.github.io/ace/) for EPUB&nbsp;3.
 
 EPUB&nbsp;3 **also** supports media overlays, which provide synchronized audio narration, widely used for persons with print disabilities. In EPUB&nbsp;3, these types of books are created by using Media Overlay Documents to describe the timing for the pre-recorded audio narration and how it relates to the EPUB Content Document markup. The file format for Media Overlays is defined as a subset of SMIL, a W3C recommendation for representing synchronized multimedia information in XML. 
 
