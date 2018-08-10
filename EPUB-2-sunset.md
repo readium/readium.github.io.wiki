@@ -45,7 +45,7 @@ The more semantic markup that HTML5 provides can be leveraged by EPUB&nbsp;3 rea
 
 #### 4. Support of any language
 
-EPUB&nbsp;2 is limited to left to right (LTR) text and page-progression direction.  EPUB&nbsp;2 also doesn't support bidirectional (bidi) text. EPUB&nbsp;3, on the other hand, supports any Unicode text, including RTL directionality and vertical writing. Thus, virtually any language, including Arabic, Hebrew, Japanese, and Chinese, can now be published as EPUB&nbsp;3 files.
+EPUB 2 cannot support right-to-left text, bidirectional (bidi) text, or vertical writing. EPUB&nbsp;3 supports virtually every language in the world, including Arabic, Chinese, horizontal and vertical Japanese, and Hebrew. RTL and LTR languages can be mixed. 
 
 #### 5. Accessibility Conformance Requirements
 
