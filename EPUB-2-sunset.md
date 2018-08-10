@@ -28,12 +28,13 @@ So EPUB&nbsp;3 was chartered in May of 2010 and became a recommendation in 2011.
 ### Why Switch to EPUB&nbsp;3?
 Why should EPUB&nbsp;2 producers switch to EPUB&nbsp;3?  The short answer is to enable delivery of richer, more accessible content. EPUB&nbsp;3 is simply more capable, more expressive, more powerful. The following sections examine various use-cases, which show how EPUB&nbsp;3, based on today's web technology, leaves EPUB 2 behind. 
 
-#### 1. Structured Documents
-EPUB&nbsp;2 content documents are based on XHTML 1.0 (Transitional) which is the XML form of HTML 4.  EPUB&nbsp;3 changed the base HTML content requirement from HTML4 to HTML5.  Among the featuresHTML 5 introduced are a number of important structural constructs (*e.g.* `section`, `header`, *etc.*).  This markup has two major advantages:
+#### 1. Document structure and semantics
 
-- The markup can be leveraged at authoring time to work with XML-aware production tools to both build the content as well as extracting useful information for curation, etc.
-- EPUB&nbsp;3-aware reading systems can detect the structured markup and use that to provide capabilities in layout and user-interaction (*e.g.* dynamic layout) that are not possible in EPUB&nbsp;2.
+EPUB&nbsp;2 content documents are based on XHTML 1.0 (Transitional) which is essentially HTML 4 expressed as XML.   
 
+EPUB&nbsp;3 is based on the XML serialization of HTML5. HTML5 has a much richer vocabulary for expressing the content of complex documents, including the `section`, `header`, `figure`, and `aside` elements. HTML5 also includes native support for audio and video. This has benefits for both creating and consuming content. Most publishers have production tools that work with structured documents. It's now easier to transform those documents into HTML5, and to maintain this critical semantic information for use in other products and systems. This also allows EPUB&nbsp;3 reading systems to provide new features based on this richer markup, as we will see below.
+
+Content creators can also leverage EPUB&nbsp;3's [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/), which allows even richer tagging of document content than is built into HTML5. 
 #### 2. Enhanced typography
 
 As EPUB&nbsp;2 has limited support for high quality in typography, eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB&nbsp;3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
