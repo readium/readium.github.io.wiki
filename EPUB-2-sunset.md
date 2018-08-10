@@ -8,7 +8,7 @@ Dave Cramer<br/>
 George Kerscher
 
 ### Abstract
-EPUB&nbsp;3 became a recommendation in 2011, but even today a significant proportion of EPUBs being produced are still EPUB&nbsp;2 documents.  This white paper explores EPUB&nbsp;2 obsolescence in all its capabilities, even for simple books.   
+Although EPUB&nbsp;3 has been a recommended specification since 2011, many publishers are still creating EPUB 2 files. This white paper describes the many advantages of moving to EPUB&nbsp;3, and recommends that all publishers stop creating EPUB 2.  
 
 ### Introduction
 EPUB has been around since 2007 when EPUB&nbsp;2 became a recommendation of the IDPF.  While EPUB&nbsp;2 was a sufficient specification for a first reading experience and provides support for some publishing needs, it was build on a reduced set of perishable standards, namely:
@@ -290,4 +290,3 @@ This appendix provides a guide to a series of example files of EPUB 3.  The file
 | Tiny-SVG | tiny3-SVG.epub | tiny-svg-epub3 | tiny3-SVG.epub | A minimalist EPUB 3 with SVG |
 | Tiny-RTL | tiny3-RTL.epub | tiny-rtl-epub3 | tiny3-RTL.epub | A minimalist EPUB 3 with RTL text |
 | Alice3 | alice3.epub | alice3-source | alice.epub | A simple, basic epub | 
-
