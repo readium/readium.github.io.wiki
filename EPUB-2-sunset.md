@@ -41,8 +41,7 @@ EPUB&nbsp;3 is more likely to enable acceptable typography than EPUB 2, partly d
 
 #### 3. Better user experience
 
-Footnotes in EPUB&nbsp;2 can cause the reader to lose the context of the footnote since the reader has to jump to the end of the chapter. 
-HTML5 also introduced the `<aside>` element. This new markup allows EPUB&nbsp;3 RS's to implement footnote/endnote pop-ups so that the readers doesn't lose their reading position. There is an excellent [article](http://www.pigsgourdsandwikis.com/2012/05/creating-pop-up-footnotes-in-epub-3-and.html) by Liz Castro on how this can be done. Leveraging such new features enabled by HTML5 allows authors to create a much more seamless, compelling experience.
+The more semantic markup that HTML5 provides can be leveraged by EPUB&nbsp;3 reading systems to create better user experiences. For example, using HTML5's `<aside>` element with EPUB's structural semantics vocabulary (`epub:type`), several reading systems have implemented pop-up footnotes, so that readers don't lose their place in the main text while navigation back and forth to notes. There is an excellent [article](http://www.pigsgourdsandwikis.com/2012/05/creating-pop-up-footnotes-in-epub-3-and.html) by Liz Castro on how this can be done.
 
 #### 4. Support of any language
 
