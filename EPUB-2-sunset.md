@@ -1,5 +1,5 @@
 # EPUB 2 sunset
-*Latest Draft: 10 August 2018*
+*Latest Draft: 13 August 2018*
 
 ### Editors
 Ric Wright <br/>
@@ -37,7 +37,7 @@ EPUB&nbsp;3 is based on the XML serialization of HTML5. HTML5 has a much richer 
 Content creators can also leverage EPUB&nbsp;3's [Structural Semantics Vocabulary](https://idpf.github.io/epub-vocabs/structure/), which allows even richer tagging of document content than is built into HTML5. 
 #### 2. Enhanced typography
 
-EPUB&nbsp;3 is more likely to enable acceptable typography than EPUB 2, partly due to most EPUB&nbsp;3 reading systems being based on browser rendering engines such as WebKit, rather than "homemade" implementations. This means that many reading systems support more CSS than is mandated in EPUB&nbsp;3. EPUB&nbsp;3's CSS profile also includes more CSS properties, such as the ability to embed fonts. 
+As EPUB 2 has limited support for high quality in typography, eBook composition for even simple text has been downgraded to a level that is not acceptable in the printing industry. EPUB 3, on the other hand, has enabled high quality text rendering by leveraging the ongoing improvements of the CSS3 standard, including drop caps and image text wrapping.
 
 #### 3. Better user experience
 
